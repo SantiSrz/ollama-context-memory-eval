@@ -6,7 +6,8 @@ Experimento de procesamiento de lenguaje natural y evaluación de memoria conver
 
 ## Contenido del trabajo
 
-* `Proyecto_IA_texto.ipynb`: notebook ejecutado con la configuración de mensajes, los parámetros fijos, las seis consultas (tres modelos × dos condiciones), una tabla comparativa, las citas literales y el análisis de los resultados.
+* `Proyecto_IA_texto_2.ipynb`: notebook ejecutable con la configuración de mensajes, parámetros fijos, las seis consultas en Ollama (tres modelos × dos condiciones) y las observaciones directas de salida.
+* `informe.ipynb`: documento con el planteamiento experimental, la tabla resumen de resultados, el análisis comparativo y las conclusiones.
 
 ## Metodología
 
